@@ -1,0 +1,67 @@
+export type EventItem = {
+    image: string;
+    title: string;
+    slug: string;
+    location: string;
+    date: string;
+    time: string;
+};
+
+export const events: EventItem[] = [
+    {
+        image: "/images/event1.png",
+        title: "React Summit US 2026",
+        slug: "react-summit-us-2026",
+        location: "New York, NY, USA",
+        date: "2026-01-15",
+        time: "09:00 AM",
+    },
+    {
+        image: "/images/event2.png",
+        title: "JSNation Conference 2026",
+        slug: "jsnation-conference-2026",
+        location: "Amsterdam, Netherlands",
+        date: "2026-03-05",
+        time: "10:00 AM",
+    },
+    {
+        image: "/images/event3.png",
+        title: "Next.js Global Summit 2026",
+        slug: "nextjs-global-summit-2026",
+        location: "London, UK",
+        date: "2026-05-12",
+        time: "09:30 AM",
+    },
+    {
+        image: "/images/event4.png",
+        title: "VueConf US 2026",
+        slug: "vueconf-us-2026",
+        location: "Austin, TX, USA",
+        date: "2026-02-20",
+        time: "10:00 AM",
+    },
+    {
+        image: "/images/event5.png",
+        title: "Google Cloud Next 2026",
+        slug: "google-cloud-next-2026",
+        location: "San Jose, CA, USA",
+        date: "2026-04-07",
+        time: "09:00 AM",
+    },
+    {
+        image: "/images/event6.png",
+        title: "ETHGlobal Hackathon: Paris 2026",
+        slug: "ethglobal-paris-2026",
+        location: "Paris, France",
+        date: "2026-07-10",
+        time: "10:00 AM",
+    },
+    {
+        image: "/images/event-full.png",
+        title: "Open Source Summit North America 2026",
+        slug: "oss-na-2026",
+        location: "Vancouver, Canada",
+        date: "2026-06-22",
+        time: "09:00 AM",
+    },
+];
